@@ -55,7 +55,7 @@
   var note = document.createElement('div');
   note.setAttribute('role', 'note');
   note.style.cssText = pill + ';right:16px;max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;font-weight:500';
-  note.innerHTML = '<span><b>Концепт-дизайн</b> Никиты Кустова (nikitakustov123) — проекты, клиенты и цифры вымышлены.</span>';
+  note.innerHTML = '<span><b>Концепт-дизайн</b> — проекты, клиенты и цифры вымышлены.</span>';
   var close = document.createElement('button');
   close.type = 'button';
   close.textContent = '×';

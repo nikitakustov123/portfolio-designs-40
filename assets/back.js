@@ -19,7 +19,7 @@
   var note = document.createElement('div');
   note.setAttribute('role', 'note');
   note.style.cssText = pill + ';right:16px;max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;font-weight:500';
-  note.innerHTML = '<span><b>Concept design</b> by nikitakustov123 — projects, clients and figures are not real.</span>';
+  note.innerHTML = '<span><b>Concept design</b> — projects, clients and figures are not real.</span>';
   var close = document.createElement('button');
   close.type = 'button';
   close.textContent = '×';

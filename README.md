@@ -1,6 +1,5 @@
 # 40 portfolios
 
-Designed by **nikitakustov123**
 
 Forty standalone portfolio website designs. Each has its own profession, palette, typefaces and signature effect: canvas, SVG, Web Audio or CSS 3D.
 
@@ -71,4 +70,4 @@ Each design is a single file, `designs/<number-name>/index.html`, with no depend
 
 Contact addresses use `hello@example.com` as a placeholder.
 
-© 2026 nikitakustov123
+
